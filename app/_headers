@@ -1,0 +1,20 @@
+# Netlify / Cloudflare Pages 生效；Vercel 会忽略本文件（见 DEPLOY.md）。
+
+/sw.js
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/feedback.html
+  Cache-Control: no-cache
+
+/feedback-thanks.html
+  Cache-Control: no-cache
+
+/updates/version.json
+  Cache-Control: no-cache
+  Access-Control-Allow-Origin: *
+
+/updates/*
+  Access-Control-Allow-Origin: *
