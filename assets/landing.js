@@ -1,7 +1,7 @@
 // 动态读取 updates/version.json，渲染版本 / 大小 / 更新说明 / 下载地址。
 (function () {
   var FALLBACK_APK =
-    'https://ghfast.top/https://github.com/329zxz2016/lifearchive/releases/download/v0.8.0/LifeArchive-0.8.0.apk?v=16';
+    'https://ghfast.top/https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk?v=17';
 
   function byId(id) {
     return document.getElementById(id);
@@ -96,7 +96,7 @@
   function fail(error) {
     console.warn('[lifearchive] 读取 version.json 失败，降级到默认直链', error);
     var versionEl = byId('version-name');
-    if (versionEl) versionEl.textContent = 'v0.8.0';
+    if (versionEl) versionEl.textContent = 'v0.9.0';
     var status = byId('manifest-status');
     if (status) {
       status.textContent = '已就绪，可直接点击上方按钮下载 APK 或进入网页版。';

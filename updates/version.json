@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "0.8.0",
-  "apkUrl": "https://ghfast.top/https://github.com/329zxz2016/lifearchive/releases/download/v0.8.0/LifeArchive-0.8.0.apk?v=16",
-  "sha256": "C84431F1B765B054053FD5A4358BE58D45CF632AAF6DD411D1C82097FAB79955",
-  "sizeBytes": 11492819,
-  "releasedAt": "2026-11-14T14:52:04.076Z",
-  "notes": "v0.8.0：全新 5 栏移动工作台布局；新增 4 套高清意境壁纸画境主题（晨雾松林、水墨银杏、星河极光、暮云海平）与 4 套主流标准饱和度护眼纯色主题；精简页面冗余标头，补齐档案库全部分类专属彩色图标；发布站与自动更新迁移至 GitHub Pages + 国内镜像加速。",
+  "versionCode": 17,
+  "versionName": "0.9.0",
+  "apkUrl": "https://ghfast.top/https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk?v=17",
+  "sha256": "25506DCB7A90211302C177E46F312F1DD759F275837F5EC09BB69AE68BA814F9",
+  "sizeBytes": 11502144,
+  "releasedAt": "2026-12-26T06:21:30.016Z",
+  "notes": "v0.9.0：全面重构移动端 4 栏布局（今日 / 档案 / 问 AI / 我的），大幅减少冗长滚动与重复入口；新增「打包给在线 AI」一级工作台，内置预设提示词、实时字数与 Token 估算，无需配置 API 即可一键复制给 DeepSeek / ChatGPT / 豆包 / Claude。",
   "minSupportedVersionCode": 0
 }
