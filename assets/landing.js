@@ -1,7 +1,11 @@
 // 动态读取 updates/version.json，渲染版本 / 大小 / 更新说明 / 下载地址。
 (function () {
   var FALLBACK_APK =
-    'https://ghfast.top/https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk?v=17';
+    'https://329zxz2016.github.io/lifearchive/updates/LifeArchive-0.9.0.apk?v=17';
+  var FALLBACK_MIRROR_APK =
+    'https://gh-proxy.com/https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk?v=17';
+  var FALLBACK_OFFICIAL_APK =
+    'https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk';
 
   function byId(id) {
     return document.getElementById(id);
@@ -77,10 +81,28 @@
         apkUrl = FALLBACK_APK;
       }
     }
+    var mirrorUrl = FALLBACK_MIRROR_APK;
+    if (typeof m.mirrorApkUrl === 'string' && m.mirrorApkUrl.trim()) {
+      try {
+        mirrorUrl = new URL(m.mirrorApkUrl.trim(), window.location.href).toString();
+      } catch (e) {
+        mirrorUrl = FALLBACK_MIRROR_APK;
+      }
+    }
+    var officialUrl = FALLBACK_OFFICIAL_APK;
+    if (typeof m.officialApkUrl === 'string' && m.officialApkUrl.trim()) {
+      try {
+        officialUrl = new URL(m.officialApkUrl.trim(), window.location.href).toString();
+      } catch (e) {
+        officialUrl = FALLBACK_OFFICIAL_APK;
+      }
+    }
     var download = byId('download-btn');
     if (download) download.href = apkUrl;
     var latestBtn = byId('latest-btn');
-    if (latestBtn) latestBtn.href = apkUrl;
+    if (latestBtn) latestBtn.href = mirrorUrl;
+    var officialBtn = byId('official-btn');
+    if (officialBtn) officialBtn.href = officialUrl;
 
     var shaNote = byId('sha-note');
     if (shaNote && m.sha256) {
@@ -103,6 +125,10 @@
     }
     var download = byId('download-btn');
     if (download) download.href = FALLBACK_APK;
+    var latestBtn = byId('latest-btn');
+    if (latestBtn) latestBtn.href = FALLBACK_MIRROR_APK;
+    var officialBtn = byId('official-btn');
+    if (officialBtn) officialBtn.href = FALLBACK_OFFICIAL_APK;
   }
 
   fetch('updates/version.json?ts=' + Date.now(), { cache: 'no-store' })
