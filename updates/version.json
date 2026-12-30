@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "0.9.0",
-  "apkUrl": "https://329zxz2016.github.io/lifearchive/updates/LifeArchive-0.9.0.apk?v=17",
-  "mirrorApkUrl": "https://gh-proxy.com/https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk?v=17",
-  "officialApkUrl": "https://github.com/329zxz2016/lifearchive/releases/download/v0.9.0/LifeArchive-0.9.0.apk",
-  "sha256": "25506DCB7A90211302C177E46F312F1DD759F275837F5EC09BB69AE68BA814F9",
-  "sizeBytes": 11502144,
-  "releasedAt": "2026-12-26T07:50:44.310Z",
-  "notes": "v0.9.0：全面重构移动端 4 栏布局（今日 / 档案 / 问 AI / 我的），大幅减少冗长滚动与重复入口；新增「打包给在线 AI」一级工作台，内置预设提示词、实时字数与 Token 估算，无需配置 API 即可一键复制给 DeepSeek / ChatGPT / 豆包 / Claude。",
+  "versionCode": 18,
+  "versionName": "1.0.0",
+  "apkUrl": "https://329zxz2016.github.io/lifearchive/updates/LifeArchive-1.0.0.apk?v=18",
+  "mirrorApkUrl": "https://gh-proxy.com/https://github.com/329zxz2016/lifearchive/releases/download/v1.0.0/LifeArchive-1.0.0.apk?v=18",
+  "officialApkUrl": "https://github.com/329zxz2016/lifearchive/releases/download/v1.0.0/LifeArchive-1.0.0.apk",
+  "sha256": "9E9BD08FDD36FEA810EF1E623F6DB037D6CBB345D509849EA7518ABE0DC644F2",
+  "sizeBytes": 11681540,
+  "releasedAt": "2026-12-30T02:57:33.185Z",
+  "notes": "v1.0.0 正式版（Phase 1–3 全面重构）：更名「生命档案」并修复贴底导航栏；统一「问 AI」三大入口与全格式文件识别入库（图片/PDF/Word/Excel/MD/TXT）；上线 5 档全年龄人生阶段与自动算年龄，取消全部 13 处自我打分改为零压力状态胶囊；新增灵活计划排期与 Android 原生强闹钟/常驻通知栏；全面重做数据看板（置顶异常预警、2 列 Bento 迷你趋势卡、纯原生 SVG 双折线/参考带/柱状图/状态色带）与现代左侧轨道时间轴。",
   "minSupportedVersionCode": 0
 }

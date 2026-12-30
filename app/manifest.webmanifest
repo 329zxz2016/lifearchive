@@ -1,6 +1,6 @@
 {
-  "name": "生命树",
-  "short_name": "生命树",
+  "name": "生命档案",
+  "short_name": "生命档案",
   "description": "本地优先的个人生命档案，数据只保存在本机",
   "lang": "zh-CN",
   "start_url": "./",
