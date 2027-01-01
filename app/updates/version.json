@@ -1,12 +1,12 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.1",
-  "apkUrl": "https://329zxz2016.github.io/lifearchive/updates/LifeArchive-1.0.1.apk?v=19",
-  "mirrorApkUrl": "https://gh-proxy.com/https://github.com/329zxz2016/lifearchive/releases/download/v1.0.1/LifeArchive-1.0.1.apk?v=19",
-  "officialApkUrl": "https://github.com/329zxz2016/lifearchive/releases/download/v1.0.1/LifeArchive-1.0.1.apk",
-  "sha256": "78B6BC5026A12F12025C12E872A3B1C9BC133DE552EA067AD7827F3CAE1DF996",
-  "sizeBytes": 11039002,
-  "releasedAt": "2027-01-01T14:48:35.294Z",
-  "notes": "v1.0.1 真机实测优化版：根治 Android 划掉后台闹钟不响与常驻通知消失问题（新增 CoreTaskOngoingService 前台服务与 15 秒后台测试/实时诊断卡片）；更换全新「生命档案」全端圆润图标；精简「分类档案」为极简 2 行顶部布局并修复状态栏滚动穿帮；支持自定义 5 档人生阶段年龄范围；补齐「日常门诊与住院记录」等图标；「全库加密」更名为更通俗的「应用锁」；匿名反馈迁至 App 内原生 Web3Forms 表单并彻底清除 Netlify 残留。",
+  "versionCode": 20,
+  "versionName": "1.0.2",
+  "apkUrl": "https://329zxz2016.github.io/lifearchive/updates/LifeArchive-1.0.2.apk?v=20",
+  "mirrorApkUrl": "https://gh-proxy.com/https://github.com/329zxz2016/lifearchive/releases/download/v1.0.2/LifeArchive-1.0.2.apk?v=20",
+  "officialApkUrl": "https://github.com/329zxz2016/lifearchive/releases/download/v1.0.2/LifeArchive-1.0.2.apk",
+  "sha256": "47D64714DF4E0154552B68B7DD5DB0D0E7B4CC674FB2F85AA7E0142A1E71092B",
+  "sizeBytes": 11769558,
+  "releasedAt": "2027-01-01T15:22:33.742Z",
+  "notes": "v1.0.2：全新自然扩图满铺 App 图标，彻底消除旧版外圆轮廓与四角白边；全端 PWA / 分发站 / Android 自适应图标同步更新。",
   "minSupportedVersionCode": 0
 }

@@ -1,4 +1,4 @@
-import{A as Ne}from"./AiSubNav-CQarAeJj.js";import{_ as Pe,w as ce,o as Ve,aQ as qe,c as r,a as d,b as t,n as g,F as j,r as te,h as Ie,d as c,e as G,f as E,g as h,a$ as De,q as p,k as o,i,j as H,b0 as ze,b1 as Ee,J as de,z as ve,b2 as pe,b3 as me,b4 as Me,b5 as Le,b6 as fe,b7 as be,p as u,b8 as Oe,b9 as Be}from"./index-C4sea-jC.js";import{C as Ue,b as Fe,h as Re,l as je,a as Ge,d as He}from"./scopePresets-Dc_NvqEP.js";const Ye=`你是用户的长期个人生命档案分析助手。你会收到用户主动选择的一段个人身心档案数据。
+import{A as Ne}from"./AiSubNav-CHO9xHXx.js";import{_ as Pe,w as ce,o as Ve,aQ as qe,c as r,a as d,b as t,n as g,F as j,r as te,h as Ie,d as c,e as G,f as E,g as h,a$ as De,q as p,k as o,i,j as H,b0 as ze,b1 as Ee,J as de,z as ve,b2 as pe,b3 as me,b4 as Me,b5 as Le,b6 as fe,b7 as be,p as u,b8 as Oe,b9 as Be}from"./index--Z-P14Gj.js";import{C as Ue,b as Fe,h as Re,l as je,a as Ge,d as He}from"./scopePresets-BXvSj3kj.js";const Ye=`你是用户的长期个人生命档案分析助手。你会收到用户主动选择的一段个人身心档案数据。
 
 规则：
 1. 只做趋势总结、跨维度关联的猜想、可落地的生活规划建议。
