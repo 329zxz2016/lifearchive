@@ -2,105 +2,26 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content="0; url=app/#/feedback" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#0d9488" />
-    <title>问题反馈 · 生命档案</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <title>匿名反馈 · 生命档案</title>
     <link rel="icon" type="image/png" href="icons/icon-192.png" />
     <link rel="stylesheet" href="assets/site.css" />
   </head>
   <body>
-    <div class="shell" style="max-width: 640px">
-      <header class="site-header">
-        <a href="./" class="logo" aria-label="返回首页">
-          <img src="icons/icon-192.png" alt="" width="44" height="44" />
-        </a>
-        <div class="name">
-          生命档案 · 反馈
-          <small>GITHUB ISSUES</small>
-        </div>
-        <nav class="site-nav">
-          <a href="./">下载首页</a>
-          <a href="app/">网页版 PWA</a>
-        </nav>
-      </header>
-
-      <main>
-        <div class="card">
-          <h1 style="margin: 0 0 8px; font-size: 22px">提交 Bug 或功能建议</h1>
-          <p style="margin: 0 0 18px; color: var(--muted); font-size: 14px">
-            原 Netlify 站点已停用，现统一通过 GitHub Issues 接收反馈。填写下方内容后点击按钮，将自动带出模板跳转到 GitHub 提交页（请勿包含个人健康或隐私数据）。
-          </p>
-
-          <form id="issue-form">
-            <label style="display: block; margin-bottom: 14px">
-              <span style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px">反馈类型</span>
-              <select
-                id="fb-type"
-                style="width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); font: inherit; background: #fff"
-              >
-                <option value="Bug 反馈">Bug 反馈</option>
-                <option value="功能建议">功能建议</option>
-                <option value="使用咨询">使用咨询</option>
-              </select>
-            </label>
-
-            <label style="display: block; margin-bottom: 14px">
-              <span style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px">标题简要</span>
-              <input
-                id="fb-title"
-                type="text"
-                required
-                maxlength="120"
-                placeholder="例如：在华为手机上切换深邃暗夜主题后..."
-                style="width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); font: inherit"
-              />
-            </label>
-
-            <label style="display: block; margin-bottom: 14px">
-              <span style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px">详细描述（设备/版本/复现步骤）</span>
-              <textarea
-                id="fb-body"
-                required
-                rows="5"
-                maxlength="3000"
-                placeholder="请描述具体现象，如当前使用的是 Android APK 还是网页版 PWA..."
-                style="width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); font: inherit; resize: vertical"
-              ></textarea>
-            </label>
-
-            <button type="submit" class="btn btn-primary btn-block">
-              生成内容并前往 GitHub 提交
-            </button>
-          </form>
-
-          <p style="margin: 14px 0 0; font-size: 12.5px; color: var(--muted)">
-            也可以直接访问：
-            <a href="https://github.com/329zxz2016/lifearchive/issues" target="_blank" rel="noopener">
-              github.com/329zxz2016/lifearchive/issues
-            </a>
-          </p>
-        </div>
-      </main>
+    <div class="shell" style="max-width: 520px; padding-top: 48px">
+      <div class="card" style="text-align: center">
+        <h1 style="margin: 0 0 10px; font-size: 20px">正在打开生命档案反馈页…</h1>
+        <p style="margin: 0 0 18px; color: var(--muted); font-size: 14px">
+          匿名反馈已全面内置在应用内，支持直接提交功能建议与问题反馈。
+        </p>
+        <a class="btn btn-primary btn-block" href="app/#/feedback">立即前往匿名反馈</a>
+      </div>
     </div>
-
-    <script>
-      document.getElementById('issue-form').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var type = document.getElementById('fb-type').value;
-        var title = document.getElementById('fb-title').value.trim();
-        var body = document.getElementById('fb-body').value.trim();
-        var url =
-          'https://github.com/329zxz2016/lifearchive/issues/new?title=' +
-          encodeURIComponent('[' + type + '] ' + title) +
-          '&body=' +
-          encodeURIComponent(body + '\n\n---\n来源：GitHub Pages 反馈页');
-        window.open(url, '_blank', 'noopener');
-      });
-    </script>
   </body>
 </html>
